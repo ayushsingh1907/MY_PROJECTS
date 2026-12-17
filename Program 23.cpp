@@ -5,13 +5,8 @@ Creation Date : 14/12/2026
 
 #include<stdio.h>
 
- unsigned long long int fact(unsigned long long int n)
-{
-	if(n!=0)
-	return n * fact(n-1);
-	return 1;
-}
-    
+unsigned long long int fact(unsigned long long int n);
+
 int main()
 {
    unsigned long long int n,f;
@@ -25,7 +20,19 @@ int main()
     }
     else
     {
-     printf("\nFcatorial of %llu is %llu",n,fact(n));
+     printf("\nFcatorial of %llu is %llu",n,f);
 	}
     return 0;
 }
+
+unsigned long long int fact(unsigned long long int n)
+{
+ unsigned long long int f=1,i;
+  for(i=1;i<=n;++i)
+  {
+    f *= i;
+  }
+  return f;
+}
+    
+    
